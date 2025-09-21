@@ -9,3 +9,18 @@ if((N==1) || (N==0)) return ans ;
 else calZero(N/2) ; 
 
 endfunction 
+
+
+//constraint byte "a"  always have no. od 1's are 4 
+rand byte a ; //
+
+constraint ABC {$countones(a)==4 ;}  // With $countones
+constraint ABC {                     // Without $countones 
+                 foreach(a[i])begin
+                 if(a[i] == 0) count++;
+                 end 
+                 count == 4 ;                      
+                } 
+
+
+
