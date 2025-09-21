@@ -1,0 +1,11 @@
+// Given an integer N, please calculate the number of 0s in its binary form. For example, N = 5.  The binary form is 0x101. The number of 0s is 1.
+
+
+function int calZero(int N) ;
+static int ans ;
+
+if(N%2 == 0) ans ++ ; 
+if((N==1) || (N==0)) return ans ; 
+else calZero(N/2) ; 
+
+endfunction 
